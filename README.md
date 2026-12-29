@@ -10,11 +10,6 @@ I'm a developer passionate about MCBE ScriptAPI and Discord Bot development.
 - **Tools**<br>
 <img src="https://img.shields.io/badge/-Git-F05032.svg?logo=git&style=social">, <img src="https://img.shields.io/badge/-Docker-1488C6.svg?logo=docker&style=social">, <img src="https://img.shields.io/badge/-Visual%20Studio%20Code-000000.svg?logo=VisualStudioCode&style=social">
 
-## Connect with me
-
-- <a href="https://github.com/hr951"><img src="https://img.shields.io/github/followers/hr951?label=Follow&style=social"></a>
-- <a href="https://x.com/hi_ro951"><img src="https://img.shields.io/twitter/follow/hi_ro951?style=social"></a>
-
 <p align="left">
   <picture>
         <source media="(prefers-color-scheme: dark)"  srcset="output/metrics.base.svg" width="400" />
