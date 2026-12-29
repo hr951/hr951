@@ -9,6 +9,7 @@ I'm a developer passionate about MCBE ScriptAPI and Discord Bot development.
 <img src="https://img.shields.io/badge/-Node.js-339933.svg?logo=node.js&style=social"><br>
 - **Tools**<br>
 <img src="https://img.shields.io/badge/-Git-F05032.svg?logo=git&style=social">, <img src="https://img.shields.io/badge/-Docker-1488C6.svg?logo=docker&style=social">, <img src="https://img.shields.io/badge/-Visual%20Studio%20Code-000000.svg?logo=VisualStudioCode&style=social">
+<hr>
 
 <p align="left">
   <picture>
@@ -23,3 +24,4 @@ I'm a developer passionate about MCBE ScriptAPI and Discord Bot development.
   </picture>
 </p>
 
+<hr>
